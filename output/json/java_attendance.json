@@ -1,0 +1,677 @@
+[
+    {
+        "roll_number":323103310001,
+        "student_name":"Aarav Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":54,
+        "attendance_percentage":90.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310002,
+        "student_name":"Ananya Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":43,
+        "attendance_percentage":71.67,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310003,
+        "student_name":"Arjun Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":52,
+        "attendance_percentage":86.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310004,
+        "student_name":"Bhavya Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":39,
+        "attendance_percentage":65.0,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310005,
+        "student_name":"Charan Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":51,
+        "attendance_percentage":85.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310006,
+        "student_name":"Diya Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":36,
+        "attendance_percentage":60.0,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310007,
+        "student_name":"Ishaan Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":48,
+        "attendance_percentage":80.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310008,
+        "student_name":"Kavya Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":35,
+        "attendance_percentage":58.33,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310009,
+        "student_name":"Kiran Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":45,
+        "attendance_percentage":75.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310010,
+        "student_name":"Meera Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":56,
+        "attendance_percentage":93.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310011,
+        "student_name":"Nikhil Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":43,
+        "attendance_percentage":71.67,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310012,
+        "student_name":"Pooja Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":53,
+        "attendance_percentage":88.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310013,
+        "student_name":"Rahul Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":42,
+        "attendance_percentage":70.0,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310014,
+        "student_name":"Sneha Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":50,
+        "attendance_percentage":83.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310015,
+        "student_name":"Varun Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":38,
+        "attendance_percentage":63.33,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310016,
+        "student_name":"Aditya Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":49,
+        "attendance_percentage":81.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310017,
+        "student_name":"Aishwarya Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":35,
+        "attendance_percentage":58.33,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310018,
+        "student_name":"Anil Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":45,
+        "attendance_percentage":75.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310019,
+        "student_name":"Deepika Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":56,
+        "attendance_percentage":93.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310020,
+        "student_name":"Gautham Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":42,
+        "attendance_percentage":70.0,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310021,
+        "student_name":"Harsha Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":53,
+        "attendance_percentage":88.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310022,
+        "student_name":"Keerthi Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":39,
+        "attendance_percentage":65.0,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310023,
+        "student_name":"Manoj Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":51,
+        "attendance_percentage":85.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310024,
+        "student_name":"Navya Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":39,
+        "attendance_percentage":65.0,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310025,
+        "student_name":"Pranav Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":48,
+        "attendance_percentage":80.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310026,
+        "student_name":"Rohit Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":36,
+        "attendance_percentage":60.0,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310027,
+        "student_name":"Sahithi Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":47,
+        "attendance_percentage":78.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310028,
+        "student_name":"Sandeep Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":56,
+        "attendance_percentage":93.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310029,
+        "student_name":"Sowmya Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":45,
+        "attendance_percentage":75.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310030,
+        "student_name":"Vamsi Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":53,
+        "attendance_percentage":88.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310031,
+        "student_name":"Abhinav Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":42,
+        "attendance_percentage":70.0,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310032,
+        "student_name":"Amulya Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":52,
+        "attendance_percentage":86.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310033,
+        "student_name":"Bharath Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":39,
+        "attendance_percentage":65.0,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310034,
+        "student_name":"Chandana Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":49,
+        "attendance_percentage":81.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310035,
+        "student_name":"Dinesh Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":37,
+        "attendance_percentage":61.67,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310036,
+        "student_name":"Eshwar Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":47,
+        "attendance_percentage":78.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310037,
+        "student_name":"Gowthami Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":57,
+        "attendance_percentage":95.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310038,
+        "student_name":"Hemanth Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":44,
+        "attendance_percentage":73.33,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310039,
+        "student_name":"Jahnavi Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":55,
+        "attendance_percentage":91.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310040,
+        "student_name":"Karthik Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":43,
+        "attendance_percentage":71.67,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310041,
+        "student_name":"Lakshmi Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":52,
+        "attendance_percentage":86.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310042,
+        "student_name":"Madhav Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":39,
+        "attendance_percentage":65.0,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310043,
+        "student_name":"Nandini Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":50,
+        "attendance_percentage":83.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310044,
+        "student_name":"Pavan Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":37,
+        "attendance_percentage":61.67,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310045,
+        "student_name":"Riya Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":46,
+        "attendance_percentage":76.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310046,
+        "student_name":"Sai Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":35,
+        "attendance_percentage":58.33,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310047,
+        "student_name":"Shreya Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":44,
+        "attendance_percentage":73.33,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310048,
+        "student_name":"Tarun Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":55,
+        "attendance_percentage":91.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310049,
+        "student_name":"Uma Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":41,
+        "attendance_percentage":68.33,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310050,
+        "student_name":"Vikram Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":53,
+        "attendance_percentage":88.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310051,
+        "student_name":"Akshay Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":40,
+        "attendance_percentage":66.67,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310052,
+        "student_name":"Anusha Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":51,
+        "attendance_percentage":85.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310053,
+        "student_name":"Chaitanya Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":37,
+        "attendance_percentage":61.67,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310054,
+        "student_name":"Divya Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":49,
+        "attendance_percentage":81.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310055,
+        "student_name":"Farhan Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":34,
+        "attendance_percentage":56.67,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310056,
+        "student_name":"Girish Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":47,
+        "attendance_percentage":78.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310057,
+        "student_name":"Hima Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":55,
+        "attendance_percentage":91.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310058,
+        "student_name":"Jaya Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":44,
+        "attendance_percentage":73.33,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310059,
+        "student_name":"Kalyan Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":53,
+        "attendance_percentage":88.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310060,
+        "student_name":"Lavanya Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":42,
+        "attendance_percentage":70.0,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310061,
+        "student_name":"Mohan Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":50,
+        "attendance_percentage":83.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310062,
+        "student_name":"Niharika Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":40,
+        "attendance_percentage":66.67,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310063,
+        "student_name":"Omkar Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":48,
+        "attendance_percentage":80.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310064,
+        "student_name":"Pranitha Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":37,
+        "attendance_percentage":61.67,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310065,
+        "student_name":"Rakesh Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":46,
+        "attendance_percentage":76.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310066,
+        "student_name":"Srinivas Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":57,
+        "attendance_percentage":95.0,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310067,
+        "student_name":"Tejaswini Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":44,
+        "attendance_percentage":73.33,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310068,
+        "student_name":"Uday Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":55,
+        "attendance_percentage":91.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310069,
+        "student_name":"Vaishnavi Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":40,
+        "attendance_percentage":66.67,
+        "status":"Condonation"
+    },
+    {
+        "roll_number":323103310070,
+        "student_name":"Yash Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":53,
+        "attendance_percentage":88.33,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310071,
+        "student_name":"Akhila Reddy",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":38,
+        "attendance_percentage":63.33,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310072,
+        "student_name":"Bharani Rao",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":49,
+        "attendance_percentage":81.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310073,
+        "student_name":"Chiranjeevi Kumar",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":37,
+        "attendance_percentage":61.67,
+        "status":"Detained"
+    },
+    {
+        "roll_number":323103310074,
+        "student_name":"Devika Das",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":46,
+        "attendance_percentage":76.67,
+        "status":"Safe"
+    },
+    {
+        "roll_number":323103310075,
+        "student_name":"Mounika Sharma",
+        "course_code":"JAVA",
+        "classes_held":60,
+        "classes_attended":57,
+        "attendance_percentage":95.0,
+        "status":"Safe"
+    }
+]

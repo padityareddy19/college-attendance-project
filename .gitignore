@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local editor settings
+.vscode/
+
+# Personal or real attendance files
+data/raw/*.xlsx
+
+# Temporary files
+*.tmp
+*.log
+
+# Local database credentials
+.env
